@@ -20,4 +20,6 @@ buffalo db migrate up
 
 buffalo dev
 ```
+```
 http://localhost:3000 
+```
