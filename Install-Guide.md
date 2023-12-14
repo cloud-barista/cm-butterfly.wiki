@@ -11,7 +11,7 @@
 # Buffalo Install
 [Official page](https://gobuffalo.io/documentation/deploy/packing/)
 
-# how to install
+# How to install
 ```
 git clone https://github.com/cloud-barista/cm-butterfly
 
