@@ -33,4 +33,8 @@ buffalo db migrate up
 
 buffalo dev
 ```
+
+# Test WEB
+```
 http://localhost:3000 
+```
