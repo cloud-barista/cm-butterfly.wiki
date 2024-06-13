@@ -10,7 +10,11 @@ If you have any difficulties in using cm-butterfly, please let us know.
 ```
 # Overview
 ## 클라우드 마이그레이션 통합 플랫폼 포털이란
-클라우드 마이그레이션 통합 플랫폼 포털은 활용 편의성 제공을 위해 사용자에게 웹 기반의 GUI 환경을 제공한다. 사용자는 별도의 응용 개발 없이 GUI 환경의 클라우드 마이그레이션 통합 플랫폼 포털 기능을 활용할 수 있으며, 실행 중인 다수의 클라우드 마이그레이션 서비스 정보 등을 화면으로 제공받을 수 있다.
+클라우드 마이그레이션 통합 플랫폼 포털은 활용 편의성 제공을 위해 사용자에게 웹 기반의 GUI 환경을 제공한다. 
+
+사용자는 별도의 응용 개발 없이 GUI 환경의 클라우드 마이그레이션 통합 플랫폼 포털 기능을 활용할 수 있으며, 실행 중인 다수의 클라우드 마이그레이션 서비스 정보 등을 화면으로 제공받을 수 있다.
+
+
 ***
 ### ▶ **[Quick Guide](https://github.com/cloud-barista/cm-butterfly/wiki/Quick-Start-Guide)**
 ***
@@ -37,14 +41,13 @@ If you have any difficulties in using cm-butterfly, please let us know.
 
 - ##### 시험환경
   - OS: Ubuntu 20.04
-  - Build: Go 1.21
-  - Container: v19.03
+  - Build: Go 1.22
+  - Container: v25.00
 
 #### 2. 실행 방법
 
 - ##### 소스 기반 실행: https://github.com/cloud-barista/cm-butterfly/wiki/Quick-Start-Guide
 - ##### 컨테이너 기반 실행: https://github.com/cloud-barista/cm-butterfly/wiki/Docker-based-Start-Guide
-
 
 #### 3. 제공 자원
 -
@@ -62,7 +65,6 @@ If you have any difficulties in using cm-butterfly, please let us know.
 
 
 #### 7. 특이 사항
-- 개발상태: -
 
 
 #### 8. 활용 정보
