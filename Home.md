@@ -44,7 +44,6 @@ If you have any difficulties in using cm-butterfly, please let us know.
 
 - ##### 소스 기반 실행: https://github.com/cloud-barista/cm-butterfly/wiki/Quick-Start-Guide
 - ##### 컨테이너 기반 실행: https://github.com/cloud-barista/cm-butterfly/wiki/Docker-based-Start-Guide
-- ##### cb-operator 기반 실행: https://github.com/cloud-barista/cm-butterfly
 
 
 #### 3. 제공 자원
