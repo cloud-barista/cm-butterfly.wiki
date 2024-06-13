@@ -13,7 +13,7 @@ cp conf/setup.sample.env conf/setup.env
 ### edit setup.env if you need (default is localhost)
 > -> CICADA_URL\
 > -> HONEYBEE_URL\
-> -> BEETLE_URL\
+> -> BEETLE_URL
 
 ```shell
 source conf/setup.env
